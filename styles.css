@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+
+#main{
+    height: 100%;
+    width :100;
+    background:#fff;
+}
+
+.nav{
+   padding: 2rem 3rem 0rem 3rem;
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+    padding-right: 2rem;
+}
+
+.nav h2{
+    font-weight: 100;
+}
+
+ h1{
+    font-size: 21vw;
+    padding-left: 3rem;
+    font-weight: 100;
+    
+}
+
+img{
+    position: absolute;
+    object-fit: cover;
+}
+.a{
+    width: 12vw;
+    left: 55%;
+    top: 65%;
+}
+.b{
+    width: 12vw;
+    height: 28vh;
+     left: 45%;
+    top: 53%;
+}
+.c{
+    width: 13vw;
+    height: 40vh;
+    left: 65%;
+    top: 45%;
+}
+.side{
+    width: 18rem;
+    padding-left: 3rem;
+}
+.side h2{
+    padding: 2.5rem 0 .5rem 0;
+}
+.side p{
+    line-height: 1.5rem;
+}
+.side h3{
+    padding: 1.5rem 0 .5rem 0;
+}
+
+.last{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+}
+.last .d{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+.last .e{
+    text-decoration: none;
+}
+
+.e i{
+    padding-left: .8rem;
+}
